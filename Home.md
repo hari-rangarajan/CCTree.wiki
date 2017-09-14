@@ -2,7 +2,7 @@
 <font size="3"><font size="4">CCTree is a Vim 7 plugin that displays hierarchical call-trees for functions or files using a Cscope database. The functionality is similar to that offered by other IDEs and source-analysis applications, i.e., Kscope, Source navigator, and Eclipse. Currently, works best for C.</font><br>
 </font>
 <hr width="100%" size="2">
-<i><font size="3"><span style="color:rgb(0,255,0)"><span style="color:rgb(0,0,0)">Also</span><b><span style="color:rgb(0,0,0)">,</span> </b></span>check out&nbsp; <a href="http://sourceforge.net/projects/ccglue/" rel="nofollow">http://sourceforge.net/projects/ccglue/ </a>for a companion tool that can produce cross-reference files from cscope [and ctags] databases that CCTree can load directly from disk.</font></i><br>
+<i><font size="3"><span style="color:rgb(0,255,0)"><span style="color:rgb(0,0,0)">Also</span><b><span style="color:rgb(0,0,0)">,</span> </b></span>check out&nbsp; <a href="http://sourceforge.net/projects/ccglue/" rel="nofollow">http://github.com/har-rangarajan/ccglue/ </a>for a companion tool that can produce cross-reference files from cscope [and ctags] databases that CCTree can load directly from disk.</font></i><br>
 <hr width="100%" size="2">
 <div style="text-align:center"><font size="1"><font size="2"><i>HTML comment gadget has been added to the Feedback/Comments page. You can leave your queries or comments on the page.</i></font><br>
 <br>
