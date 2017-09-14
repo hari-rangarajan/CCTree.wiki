@@ -24,8 +24,6 @@ CCTree plugin (http://http://www.vim.org/scripts/script.php?script_id=2368).
 Mandatory or optional arguments to long options are also mandatory or optional
 for any corresponding short options.
 
-Report bugs to <hariranga@users.sourceforge.net>.
-
 
 How to use?
 Command line:
